@@ -1050,5 +1050,55 @@ let problems = [
 		"title": String.raw`Leibniz Formula for \(\pi\)`,
 		"description": "Infinite alternating series representation for pi.",
 		"latex": String.raw`\frac{\pi}{4} = \sum_{n=0}^\infty \frac{(-1)^n}{2n+1}`
+	},
+	{
+		"title": "Euler's Formula",
+		"description": "Connects complex exponentials to trigonometric functions.",
+		"latex": String.raw`e^{ix} = \cos x + i\sin x`
+	},
+	{
+		"title": "Pick's Theorem",
+		"description": "Computes the area of a simple lattice polygon from its interior and boundary integer points.",
+		"latex": String.raw`A = i + \frac{b}{2} - 1`
+	},
+	{
+		"title": "Kepler's Third Law",
+		"description": "Relates the orbital period of a planet to the semi-major axis of its orbit.",
+		"latex": String.raw`T^2 = \frac{4\pi^2}{GM} a^3`
+	},
+	{
+		"title": "Arrhenius Equation",
+		"description": "Describes the temperature dependence of chemical reaction rates.",
+		"latex": String.raw`k = A e^{-\frac{E_a}{RT}}`
+	},
+	{
+		"title": "Cosine Similarity",
+		"description": "Measures similarity between two non-zero vectors using the cosine of the angle between them.",
+		"latex": String.raw`\cos(\theta) = \frac{\mathbf{A} \cdot \mathbf{B}}{\|\mathbf{A}\| \|\mathbf{B}\|}`
+	},
+	{
+		"title": "Hoeffding's Inequality",
+		"description": "Upper bound on the probability that the sample mean of bounded independent random variables deviates from its expectation.",
+		"latex": String.raw`\mathbb{P}(|\bar{X} - \mu| \ge t) \le 2e^{-2nt^2}`
+	},
+	{
+		"title": "Machin's Formula",
+		"description": "Arctangent identity famously used to compute digits of pi.",
+		"latex": String.raw`\frac{\pi}{4} = 4\arctan\left(\frac{1}{5}\right) - \arctan\left(\frac{1}{239}\right)`
+	},
+	{
+		"title": "Rodrigues' Formula",
+		"description": "Explicit closed-form expression for the Legendre polynomials.",
+		"latex": String.raw`P_n(x) = \frac{1}{2^n n!} \frac{\mathrm{d}^n}{\mathrm{d}x^n} (x^2 - 1)^n`
+	},
+	{
+		"title": "Lagrange Interpolation Polynomial",
+		"description": "Constructs the unique polynomial of lowest degree that passes through a given set of points.",
+		"latex": String.raw`L(x) = \sum_{j=0}^k y_j \prod_{m \ne j} \frac{x - x_m}{x_j - x_m}`
+	},
+	{
+		"title": "Planck's Law",
+		"description": "Describes the spectral radiance of electromagnetic radiation emitted by a black body in thermal equilibrium.",
+		"latex": String.raw`B(\nu, T) = \frac{2h\nu^3}{c^2} \frac{1}{e^{\frac{h\nu}{k_B T}} - 1}`
 	}
 ];
